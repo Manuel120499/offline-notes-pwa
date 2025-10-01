@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PWA – Offline Notes</title>
+  <meta name="description" content="Una piccola PWA per prendere note offline.">
+  <meta name="theme-color" content="#0f766e" />
+  <!-- iOS PWA tweaks -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Offline Notes">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Offline Notes</h1>
+    <button id="installBtn" hidden>Installa</button>
+  </header>
+
+  <main class="container">
+    <section class="composer">
+      <textarea id="noteInput" placeholder="Scrivi una nota..."></textarea>
+      <div class="row">
+        <button id="addBtn">Aggiungi</button>
+        <button id="clearAllBtn" class="ghost">Svuota tutto</button>
+      </div>
+      <p class="hint">Funziona offline. Le note restano sul dispositivo (LocalStorage).</p>
+    </section>
+
+    <section>
+      <ul id="notesList" class="notes"></ul>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>Made with ❤️ – PWA Starter</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
